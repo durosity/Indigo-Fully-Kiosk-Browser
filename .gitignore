@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.indigoPlugin/Contents/Packages/
+*.indigoPlugin/Contents/Resources/
+*.zip

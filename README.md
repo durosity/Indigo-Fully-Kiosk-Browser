@@ -27,8 +27,8 @@ All states are exposed for use in Indigo triggers, schedules, and control pages.
 
 ## Installation
 
-1. Download the latest `.indigoplugin` from the [Releases](../../releases) page
-2. Double-click it to install in Indigo
+1. Download the latest `Fully.Kiosk.Browser.vX.Y.Z.indigoplugin.zip` from the [Releases](../../releases) page
+2. Unzip it and double-click `Fully Kiosk Browser.indigoPlugin` to install in Indigo
 3. Enable the plugin in **Plugins → Fully Kiosk Browser → Enable**
 4. Configure the update frequency (default 60 seconds) in the plugin preferences
 
@@ -85,6 +85,10 @@ Every device exposes the following states for use in triggers and control pages:
 **Commands silently fail** — Enable debug logging in the plugin preferences and re-try the action. The full URL and response will be logged.
 
 **Bad battery / power readings on a non-portable device** — Some devices (e.g. PoE-powered displays without batteries) report odd or constant values. The plugin just surfaces whatever Fully reports.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

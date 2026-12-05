@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<PluginConfig>
+    <Field id="updateFrequency" type="textfield" defaultValue="60">
+        <Label>Update Frequency (seconds):</Label>
+    </Field>
+    <Field id="showDebugInfo" type="checkbox" defaultValue="false">
+        <Label>Enable debug logging:</Label>
+    </Field>
+</PluginConfig>

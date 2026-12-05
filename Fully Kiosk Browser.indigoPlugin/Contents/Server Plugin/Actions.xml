@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<Actions>
+    <Action id="screenOn" deviceFilter="self.fullyKiosk">
+        <Name>Turn Screen On</Name>
+        <CallbackMethod>screen_on</CallbackMethod>
+    </Action>
+
+    <Action id="screenOff" deviceFilter="self.fullyKiosk">
+        <Name>Turn Screen Off</Name>
+        <CallbackMethod>screen_off</CallbackMethod>
+    </Action>
+
+    <Action id="loadUrl" deviceFilter="self.fullyKiosk">
+        <Name>Load URL</Name>
+        <CallbackMethod>load_url</CallbackMethod>
+        <ConfigUI>
+            <Field id="url" type="textfield">
+                <Label>URL:</Label>
+            </Field>
+        </ConfigUI>
+    </Action>
+
+    <Action id="setBrightness" deviceFilter="self.fullyKiosk">
+        <Name>Set Screen Brightness</Name>
+        <CallbackMethod>set_brightness</CallbackMethod>
+        <ConfigUI>
+            <Field id="brightness" type="textfield" defaultValue="128">
+                <Label>Brightness (0-255):</Label>
+            </Field>
+        </ConfigUI>
+    </Action>
+
+    <Action id="startScreensaver" deviceFilter="self.fullyKiosk">
+        <Name>Start Screensaver</Name>
+        <CallbackMethod>start_screensaver</CallbackMethod>
+    </Action>
+
+    <Action id="stopScreensaver" deviceFilter="self.fullyKiosk">
+        <Name>Stop Screensaver</Name>
+        <CallbackMethod>stop_screensaver</CallbackMethod>
+    </Action>
+
+    <Action id="textToSpeech" deviceFilter="self.fullyKiosk">
+        <Name>Text to Speech</Name>
+        <CallbackMethod>text_to_speech</CallbackMethod>
+        <ConfigUI>
+            <Field id="text" type="textfield">
+                <Label>Text to Speak:</Label>
+            </Field>
+        </ConfigUI>
+    </Action>
+
+    <Action id="playSound" deviceFilter="self.fullyKiosk">
+        <Name>Play Sound</Name>
+        <CallbackMethod>play_sound</CallbackMethod>
+        <ConfigUI>
+            <Field id="url" type="textfield">
+                <Label>Sound URL:</Label>
+            </Field>
+        </ConfigUI>
+    </Action>
+
+    <Action id="setVolume" deviceFilter="self.fullyKiosk">
+        <Name>Set Volume</Name>
+        <CallbackMethod>set_volume</CallbackMethod>
+        <ConfigUI>
+            <Field id="volume" type="textfield" defaultValue="50">
+                <Label>Volume (0-100):</Label>
+            </Field>
+            <Field id="stream" type="menu" defaultValue="3">
+                <Label>Audio Stream:</Label>
+                <List>
+                    <Option value="0">Voice Call</Option>
+                    <Option value="1">System</Option>
+                    <Option value="2">Ring</Option>
+                    <Option value="3">Media</Option>
+                    <Option value="4">Alarm</Option>
+                    <Option value="5">Notification</Option>
+                </List>
+            </Field>
+        </ConfigUI>
+    </Action>
+
+    <Action id="restartApp" deviceFilter="self.fullyKiosk">
+        <Name>Restart Fully Kiosk App</Name>
+        <CallbackMethod>restart_app</CallbackMethod>
+    </Action>
+
+    <Action id="rebootDevice" deviceFilter="self.fullyKiosk">
+        <Name>Reboot Device</Name>
+        <CallbackMethod>reboot_device</CallbackMethod>
+    </Action>
+
+    <Action id="enableKioskMode" deviceFilter="self.fullyKiosk">
+        <Name>Enable Kiosk Mode</Name>
+        <CallbackMethod>enable_kiosk_mode</CallbackMethod>
+    </Action>
+
+    <Action id="disableKioskMode" deviceFilter="self.fullyKiosk">
+        <Name>Disable Kiosk Mode</Name>
+        <CallbackMethod>disable_kiosk_mode</CallbackMethod>
+    </Action>
+
+    <Action id="refreshDevice" deviceFilter="self.fullyKiosk">
+        <Name>Refresh Device Status</Name>
+        <CallbackMethod>refresh_device</CallbackMethod>
+    </Action>
+</Actions>

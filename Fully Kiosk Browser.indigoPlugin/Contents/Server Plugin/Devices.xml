@@ -1,0 +1,138 @@
+<?xml version="1.0"?>
+<Devices>
+    <Device type="custom" id="fullyKiosk">
+        <Name>Fully Kiosk Browser</Name>
+        <ConfigUI>
+            <Field id="address" type="textfield">
+                <Label>IP Address or Hostname:</Label>
+            </Field>
+            <Field id="port" type="textfield" defaultValue="2323">
+                <Label>Port:</Label>
+            </Field>
+            <Field id="password" type="textfield" secure="true">
+                <Label>Remote Admin Password:</Label>
+            </Field>
+            <Field id="instructions" type="label" fontSize="small" alignWithControl="true">
+                <Label>Enter the IP address and Remote Admin password configured in Fully Kiosk Browser settings.</Label>
+            </Field>
+        </ConfigUI>
+        <States>
+            <State id="status">
+                <ValueType>String</ValueType>
+                <TriggerLabel>Status</TriggerLabel>
+                <ControlPageLabel>Status</ControlPageLabel>
+            </State>
+            <State id="batteryLevel">
+                <ValueType>Integer</ValueType>
+                <TriggerLabel>Battery Level</TriggerLabel>
+                <ControlPageLabel>Battery</ControlPageLabel>
+            </State>
+            <State id="batteryCharging">
+                <ValueType>Boolean</ValueType>
+                <TriggerLabel>Battery Charging</TriggerLabel>
+                <ControlPageLabel>Charging</ControlPageLabel>
+            </State>
+            <State id="screenOn">
+                <ValueType>Boolean</ValueType>
+                <TriggerLabel>Screen On</TriggerLabel>
+                <ControlPageLabel>Screen</ControlPageLabel>
+            </State>
+            <State id="screenBrightness">
+                <ValueType>Integer</ValueType>
+                <TriggerLabel>Screen Brightness</TriggerLabel>
+                <ControlPageLabel>Brightness</ControlPageLabel>
+            </State>
+            <State id="currentUrl">
+                <ValueType>String</ValueType>
+                <TriggerLabel>Current URL</TriggerLabel>
+                <ControlPageLabel>URL</ControlPageLabel>
+            </State>
+            <State id="kioskMode">
+                <ValueType>Boolean</ValueType>
+                <TriggerLabel>Kiosk Mode</TriggerLabel>
+                <ControlPageLabel>Kiosk Mode</ControlPageLabel>
+            </State>
+            <State id="kioskLocked">
+                <ValueType>Boolean</ValueType>
+                <TriggerLabel>Kiosk Locked</TriggerLabel>
+                <ControlPageLabel>Locked</ControlPageLabel>
+            </State>
+            <State id="appVersion">
+                <ValueType>String</ValueType>
+                <TriggerLabel>App Version</TriggerLabel>
+                <ControlPageLabel>App Version</ControlPageLabel>
+            </State>
+            <State id="androidVersion">
+                <ValueType>String</ValueType>
+                <TriggerLabel>Android Version</TriggerLabel>
+                <ControlPageLabel>Android</ControlPageLabel>
+            </State>
+            <State id="deviceModel">
+                <ValueType>String</ValueType>
+                <TriggerLabel>Device Model</TriggerLabel>
+                <ControlPageLabel>Model</ControlPageLabel>
+            </State>
+            <State id="deviceName">
+                <ValueType>String</ValueType>
+                <TriggerLabel>Device Name</TriggerLabel>
+                <ControlPageLabel>Name</ControlPageLabel>
+            </State>
+            <State id="ipAddress">
+                <ValueType>String</ValueType>
+                <TriggerLabel>IP Address</TriggerLabel>
+                <ControlPageLabel>IP</ControlPageLabel>
+            </State>
+            <State id="macAddress">
+                <ValueType>String</ValueType>
+                <TriggerLabel>MAC Address</TriggerLabel>
+                <ControlPageLabel>MAC</ControlPageLabel>
+            </State>
+            <State id="wifiSignalLevel">
+                <ValueType>Integer</ValueType>
+                <TriggerLabel>WiFi Signal Level</TriggerLabel>
+                <ControlPageLabel>WiFi</ControlPageLabel>
+            </State>
+            <State id="ramFreeMemory">
+                <ValueType>Integer</ValueType>
+                <TriggerLabel>RAM Free (MB)</TriggerLabel>
+                <ControlPageLabel>Free RAM</ControlPageLabel>
+            </State>
+            <State id="ramTotalMemory">
+                <ValueType>Integer</ValueType>
+                <TriggerLabel>RAM Total (MB)</TriggerLabel>
+                <ControlPageLabel>Total RAM</ControlPageLabel>
+            </State>
+            <State id="internalStorageFree">
+                <ValueType>Integer</ValueType>
+                <TriggerLabel>Storage Free (MB)</TriggerLabel>
+                <ControlPageLabel>Free Storage</ControlPageLabel>
+            </State>
+            <State id="internalStorageTotal">
+                <ValueType>Integer</ValueType>
+                <TriggerLabel>Storage Total (MB)</TriggerLabel>
+                <ControlPageLabel>Total Storage</ControlPageLabel>
+            </State>
+            <State id="lastAppStart">
+                <ValueType>String</ValueType>
+                <TriggerLabel>Last App Start</TriggerLabel>
+                <ControlPageLabel>Last Start</ControlPageLabel>
+            </State>
+            <State id="pluggedAC">
+                <ValueType>Boolean</ValueType>
+                <TriggerLabel>Plugged AC</TriggerLabel>
+                <ControlPageLabel>AC Power</ControlPageLabel>
+            </State>
+            <State id="pluggedUSB">
+                <ValueType>Boolean</ValueType>
+                <TriggerLabel>Plugged USB</TriggerLabel>
+                <ControlPageLabel>USB Power</ControlPageLabel>
+            </State>
+            <State id="pluggedWireless">
+                <ValueType>Boolean</ValueType>
+                <TriggerLabel>Plugged Wireless</TriggerLabel>
+                <ControlPageLabel>Wireless Charging</ControlPageLabel>
+            </State>
+        </States>
+        <UiDisplayStateId>batteryLevel</UiDisplayStateId>
+    </Device>
+</Devices>
